@@ -1,12 +1,12 @@
 import java.io.File
 
 fun main() {
-    val test = true
+    val test = false
 
-    val input = File( "input/day02/${if (test) "test" else "real"}.txt").readText()
-    val parsedInput = day02.parseInput(input)
-    val answer = day02.solvePart1(parsedInput)
+    val input = File( "input/day03/${if (test) "test" else "real"}.txt").readText()
+    val parsedInput = day03.parseInput(input)
+    val answer = day03.solvePart1(parsedInput)
     println(answer)
-    val answer2 = day02.solvePart2(parsedInput)
+    val answer2 = day03.solvePart2(parsedInput)
     println(answer2)
 }
